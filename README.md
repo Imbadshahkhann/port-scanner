@@ -1,4 +1,4 @@
-# ⚡ Python Port Scanner
+# ⚡ Python Port Scanner ⚡
 
 A fast multithreaded TCP port scanner.
 
